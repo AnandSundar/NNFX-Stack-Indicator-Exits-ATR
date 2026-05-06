@@ -1,0 +1,9 @@
+# Exclude specified folders
+Downloads/
+Examples/
+Free Indicators/
+Market/
+SetSymbol*/
+
+# Exclude compiled indicators
+*.ex5
